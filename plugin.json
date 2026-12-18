@@ -1,0 +1,17 @@
+{
+  "name": "tst-unit-testing-vitest-jest-pytest",
+  "displayName": "Fast, Isolated Unit Testing with Vitest, Jest, or Pytest (Viết Unit Test nhanh, cô lập với Vitest, Jest và Pytest)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/tst-unit-testing-vitest-jest-pytest",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Fast, Isolated Unit Testing with Vitest, Jest, or Pytest | Viết Unit Test nhanh, cô lập với Vitest, Jest và Pytest - Thiết kế unit test nhanh, ổn định và cô lập bằng Vitest",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply tst-unit-testing-vitest-jest-pytest (Viết Unit Test nhanh, cô lập với Vitest, Jest và Pytest) to my current task",
+    "Validate inputs and checklist for tst-unit-testing-vitest-jest-pytest"
+  ]
+}
